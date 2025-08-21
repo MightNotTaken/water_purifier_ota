@@ -1,0 +1,42 @@
+{
+  lac: 'F2E1',
+  ci: '03332EC9',
+  IMEI: '863663069376862',
+  signal: 19,
+  firmware: 'V_1.0.0',
+  operator: 'T-Mobile USA',
+  battery: 100
+}
+Pillcap {
+  id: 2,
+  lac: 'F2E1',
+  ci: '03332ECA',
+  IMEI: '863663069376862',
+  signal: 18,
+  battery: 100,
+  operator: 'T-Mobile USA',
+  firmware: 'V_1.0.0'
+}
+2025/04/10 07:38:26
+{ success: true, message: 'Success.' }
+{
+  lac: 'F2E2',
+  ci: '041158CA',
+  IMEI: '863663069433846',
+  signal: 11,
+  firmware: 'V_1.0.0',
+  operator: 'T-Mobile USA',
+  battery: 100
+}
+Pillcap {
+  id: 1,
+  lac: 'F2E2',
+  ci: '041158CA',
+  IMEI: '863663069433846',
+  signal: 11,
+  battery: 100,
+  operator: 'T-Mobile USA',
+  firmware: 'V_1.0.0'
+}
+2025/04/10 09:41:58
+{ success: true, message: 'Success.' }
